@@ -1,50 +1,110 @@
-# Welcome to your Expo app 👋
+# 🎬 Mobile Movie App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple, beautiful React Native movie app built with Expo. Discover popular movies, search for your favorites, and build your personal watchlist!
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- **🔥 Popular Movies**: Browse trending and popular movies
+- **🔍 Search**: Find movies by title or description
+- **❤️ Favorites**: Save movies to your personal favorites list
+- **📱 Movie Details**: View detailed information including cast, runtime, budget, and more
+- **🌙 Dark/Light Mode**: Automatic theme switching
+- **📱 Cross-Platform**: Works on iOS, Android, and Web
 
+## 🚀 Tech Stack
+
+- **React Native** with Expo
+- **TypeScript** for type safety
+- **Expo Router** for navigation
+- **React Context** for state management
+- **Expo Image** for optimized images
+- **Mock Data** (frontend-only implementation)
+
+## 🛠 Getting Started
+
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Run on your device**
+   - Scan the QR code with Expo Go app (iOS/Android)
+   - Press `i` for iOS simulator
+   - Press `a` for Android emulator
+   - Press `w` for web browser
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📱 App Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+```
+app/
+├── (tabs)/              # Tab navigation screens
+│   ├── index.tsx        # Popular Movies (Home)
+│   ├── search.tsx       # Movie Search
+│   └── favorites.tsx    # Favorite Movies
+├── movie/[id].tsx       # Movie Details
+└── _layout.tsx          # Root layout
 
-## Get a fresh project
+components/
+├── movie-card.tsx       # Movie card component
+├── loading.tsx          # Loading component
+└── ...
 
-When you're ready, run:
+services/
+└── movieService.ts      # Mock movie data service
 
-```bash
-npm run reset-project
+types/
+└── movie.ts            # TypeScript interfaces
+
+contexts/
+└── FavoritesContext.tsx # Favorites management
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🎨 Features Overview
 
-## Learn more
+### Home Screen
+- Grid layout of popular movies
+- Pull-to-refresh functionality
+- Smooth navigation to movie details
 
-To learn more about developing your project with Expo, look at the following resources:
+### Search Screen
+- Real-time search as you type
+- Debounced search for performance
+- Empty state handling
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Favorites Screen
+- Personal movie collection
+- Easy access to saved movies
+- Empty state when no favorites
 
-## Join the community
+### Movie Details
+- Full-screen backdrop image
+- Comprehensive movie information
+- Add/remove favorites functionality
+- Production details and financial data
 
-Join our community of developers creating universal apps.
+## 🔧 Customization
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+The app uses mock data for demonstration. To connect to a real API:
+
+1. Replace `MovieService` methods in `services/movieService.ts`
+2. Add API keys and endpoints
+3. Update the Movie interfaces if needed
+
+## 🎯 Future Enhancements
+
+- [ ] Real API integration (TMDB, OMDB, etc.)
+- [ ] User authentication
+- [ ] Movie ratings and reviews
+- [ ] Watchlist with different categories
+- [ ] Social features (sharing, recommendations)
+- [ ] Offline mode with local storage
+- [ ] Push notifications for new releases
+
+## 📄 License
+
+This project is open source and available under the MIT License.
